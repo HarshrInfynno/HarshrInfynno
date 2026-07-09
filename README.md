@@ -98,9 +98,19 @@
 
 ## 📈 GitHub Stats
 
+<!-- Uses github-stats-extended (maintained fork). Official vercel.app is often down. -->
+<!-- After running Actions → "Update README Stats Cards", you can switch to ./profile/stats.svg -->
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HarshrInfynno&show_icons=true&count_private=true&theme=radical&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshrInfynno&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img
+    height="165"
+    src="https://github-stats-extended.vercel.app/api?username=HarshrInfynno&show_icons=true&count_private=true&theme=radical&hide_border=true&bg_color=0D1117"
+    alt="GitHub Stats"
+  />
+  <img
+    height="165"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=HarshrInfynno&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117"
+    alt="Top Languages"
+  />
 </div>
 
 <br/>
@@ -109,19 +119,16 @@
   <img src="https://streak-stats.demolab.com?user=HarshrInfynno&theme=radical&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=HarshrInfynno&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
-</div>
-
 ---
 
 ## 📊 GitHub Metrics
 
-<!-- Appears after first successful run of .github/workflows/metrics.yml -->
 <div align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
+  <img
+    src="https://metrics.lecoq.io/HarshrInfynno?template=classic&base=header,activity,community,repositories,habit&plugins=languages,isocalendar,lines,habits&config.timezone=Asia%2FKolkata"
+    alt="GitHub Metrics"
+    width="100%"
+  />
 </div>
 
 ---
@@ -143,18 +150,6 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarshrInfynno/HarshrInfynno/output/github-contribution-grid-snake.svg" />
     <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/HarshrInfynno/HarshrInfynno/output/github-contribution-grid-snake.svg" />
   </picture>
-</div>
-
----
-
-## 💬 Quote
-
-<div align="center">
-
-> **"First, solve the problem. Then, write the code."**
->
-> — John Johnson
-
 </div>
 
 ---
