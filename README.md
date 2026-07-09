@@ -98,8 +98,6 @@
 
 ## 📈 GitHub Stats
 
-<!-- Uses github-stats-extended (maintained fork). Official vercel.app is often down. -->
-<!-- After running Actions → "Update README Stats Cards", you can switch to ./profile/stats.svg -->
 <div align="center">
   <img
     height="165"
@@ -121,35 +119,10 @@
 
 ---
 
-## 📊 GitHub Metrics
-
-<div align="center">
-  <img
-    src="https://metrics.lecoq.io/HarshrInfynno?template=classic&base=header,activity,community,repositories,habit&plugins=languages,isocalendar,lines,habits&config.timezone=Asia%2FKolkata"
-    alt="GitHub Metrics"
-    width="100%"
-  />
-</div>
-
----
-
 ## ⚡ Activity Graph
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=HarshrInfynno&theme=radical&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity Graph" width="100%" />
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<!-- Appears after first successful run of .github/workflows/snake.yml -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshrInfynno/HarshrInfynno/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarshrInfynno/HarshrInfynno/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/HarshrInfynno/HarshrInfynno/output/github-contribution-grid-snake.svg" />
-  </picture>
 </div>
 
 ---
